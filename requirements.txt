@@ -1,0 +1,7 @@
+pytest
+pydantic
+pandas
+flask
+fastapi
+uvicorn
+httpx
